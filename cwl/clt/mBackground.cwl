@@ -26,6 +26,9 @@ requirements:
     listing: 
       - entry: $(inputs.in_fits)
 baseCommand: [ mBackground ]
+hints:
+  DockerRequirement:
+    dockerPull: quay.io/mr_c/montage:latest
 arguments:
 - position: 3
   valueFrom: "$(inputs.in_fits.basename)"

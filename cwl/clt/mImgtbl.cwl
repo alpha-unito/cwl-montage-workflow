@@ -22,6 +22,9 @@ s:dateCreated: "2025-12-01"
 s:license: https://spdx.org/licenses/Apache-2.0
 
 baseCommand: [ mImgtbl ]
+hints:
+  DockerRequirement:
+    dockerPull: quay.io/mr_c/montage:latest
 inputs:
   in_dir:
     type: Directory
