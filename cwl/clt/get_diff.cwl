@@ -24,7 +24,7 @@ s:license: https://spdx.org/licenses/Apache-2.0
 baseCommand: [ "python", "generate.py" ]
 hints:
   - class: DockerRequirement
-    dockerPull: opencadc/astropy:3.9-slim
+    dockerPull: opencadc/astropy:3.14-slim
 inputs:
   in_1_name: 
     type: string
@@ -62,7 +62,3 @@ requirements:
             out["diff_name"] = ""
           with open('cwl.output.json', 'w') as f:
             json.dump(out, f)
-
-
-
-

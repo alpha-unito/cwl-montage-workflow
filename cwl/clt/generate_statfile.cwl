@@ -24,7 +24,7 @@ s:license: https://spdx.org/licenses/Apache-2.0
 baseCommand: [ "python", "generate.py" ]
 hints:
   - class: DockerRequirement
-    dockerPull: opencadc/astropy:3.9-slim
+    dockerPull: opencadc/astropy:3.14-slim
 inputs:
   diff_tbl:
     type: File

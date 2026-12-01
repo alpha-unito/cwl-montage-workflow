@@ -24,7 +24,7 @@ s:license: https://spdx.org/licenses/Apache-2.0
 baseCommand: [ "python", "extract.py" ]
 hints:
   - class: DockerRequirement
-    dockerPull: opencadc/astropy:3.9-slim
+    dockerPull: opencadc/astropy:3.14-slim
 inputs:
   images_tbl:
     type: File
@@ -52,6 +52,3 @@ requirements:
             data.append({'file': row['file'], 'url': row['URL']})
           with open('cwl.output.json', 'w') as f:
               json.dump({"urls": data}, f)
-    
-    
-

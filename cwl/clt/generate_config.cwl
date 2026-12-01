@@ -140,5 +140,3 @@ requirements:
             )
           with open(config_file, "w") as fp:
               json.dump(config, fp, indent=2)
-
-          
