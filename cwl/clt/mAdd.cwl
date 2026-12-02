@@ -26,6 +26,9 @@ requirements:
     listing: 
       - entry: $(inputs.in_fits)
 baseCommand: [ mAdd ]
+hints:
+  DockerRequirement:
+    dockerPull: quay.io/mr_c/montage:latest
 arguments:
 - position: 4
   valueFrom: "$(inputs.out_name).fits"

@@ -22,6 +22,9 @@ s:dateCreated: "2025-12-01"
 s:license: https://spdx.org/licenses/Apache-2.0
 
 baseCommand: [ mConcatFit ]
+hints:
+  DockerRequirement:
+    dockerPull: quay.io/mr_c/montage:latest
 inputs:
   statfiles_tbl:
     type: File

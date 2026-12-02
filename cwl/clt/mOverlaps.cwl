@@ -25,6 +25,9 @@ baseCommand: [ mOverlaps ]
 arguments:
 - position: 2
   valueFrom: "$(inputs.band_id)-diff.tbl"
+hints:
+  DockerRequirement:
+    dockerPull: quay.io/mr_c/montage:latest
 inputs:
   raw_tbl: 
     type: File 

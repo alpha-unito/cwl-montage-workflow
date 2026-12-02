@@ -25,6 +25,9 @@ requirements:
   NetworkAccess:
     networkAccess: true
 baseCommand: [ mArchiveGet ]
+hints:
+  DockerRequirement:
+    dockerPull: quay.io/mr_c/montage:latest
 arguments:
 - position: 2
   valueFrom: "$(inputs.data.file.replace(/.gz$/, ''))"

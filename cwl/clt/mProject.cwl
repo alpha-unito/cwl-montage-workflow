@@ -25,6 +25,9 @@ baseCommand: [ mProject ]
 arguments:
   - position: 4
     valueFrom: "$(inputs.out_name).fits"
+hints:
+  DockerRequirement:
+    dockerPull: quay.io/mr_c/montage:latest
 inputs:
   in_fits:
     type: File

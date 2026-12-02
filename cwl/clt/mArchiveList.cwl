@@ -25,6 +25,9 @@ requirements:
   NetworkAccess:
     networkAccess: true
 baseCommand: [ mArchiveList ]
+hints:
+  DockerRequirement:
+    dockerPull: quay.io/mr_c/montage:latest
 inputs:
   band:
     type:
